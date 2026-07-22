@@ -2,10 +2,8 @@ FROM python:3.12-slim
 
 WORKDIR /app
 
-# hud-python v6 is not on PyPI yet; install from the v6 branch.
-RUN apt-get update && apt-get install -y --no-install-recommends git \
-    && rm -rf /var/lib/apt/lists/*
-RUN pip install --no-cache-dir "hud-python[agents] @ git+https://github.com/hud-evals/hud-python@v6" \
+# Install HUD v6 from PyPI.
+RUN pip install --no-cache-dir "hud[agents]" \
     arc-agi pillow
 
 COPY env.py tasks.py predownload.py ./

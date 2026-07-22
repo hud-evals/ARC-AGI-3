@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "ARC-AGI-3 public bench (25 interactive grid games) as a HUD v6 environment"
 requires-python = ">=3.11"
 dependencies = [
-    "hud-python",
+    "hud",
     "arc-agi",
     "pillow",
 ]
